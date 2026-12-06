@@ -1,0 +1,13 @@
+{
+  "protocol_sha256": "5d9c3b70f7c59cf7850203a4387cc3cbe28d96446a6fe7cc0b7395532336fcb5",
+  "checkpoints_sha256": "9f17b34996ac2375ddad1d2b804e0a2ef285d829f67a549a9138e002413ea9d0",
+  "loss_manifest_sha256": "5062a98fc9200e229303695ca10beb2c53372086ef463815c49b3c0e409dd9a4",
+  "forecast_sha256": {
+    "fraymus_v75_forecast_1.jsonl": "573c6b27e7f9ca486e38b0faac680aa486f8aef17b5fc517849b1b80b8a89b48",
+    "fraymus_v75_forecast_2.jsonl": "14812c5b08f1f950c1de79d58c394af19385a805dbb1aeb3bda8a0cbfd5825df",
+    "fraymus_v75_forecast_3.jsonl": "cc11d4dbe2ac690b072117c0d84ba45caa3eba7b97c92b287cbd5824d974405c",
+    "fraymus_v75_forecast_4.jsonl": "abd0df02a5ee54e50da98972fe3f75515150ce93fdc7f8f9c48010d30a22e50a",
+    "fraymus_v75_forecast_5.jsonl": "7215428ba29c537912b04ab6aefb94ed647b878e3c5100216d92bf8f13ee298f"
+  },
+  "checkpoints": 1211
+}

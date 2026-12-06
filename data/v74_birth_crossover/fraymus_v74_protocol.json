@@ -1,0 +1,92 @@
+{
+  "new_centers": [
+    245,
+    533
+  ],
+  "widths": [
+    0.18,
+    0.36
+  ],
+  "primary_width": 0.18,
+  "elastic_scales": [
+    0.0,
+    1.0
+  ],
+  "geometries": [
+    [
+      "Autonomous front",
+      0.0625
+    ],
+    [
+      "Uniform hopping",
+      0.0625
+    ],
+    [
+      "Golden deposition",
+      0.0625
+    ],
+    [
+      "Alternate rotation",
+      0.0625
+    ],
+    [
+      "Autonomous front",
+      1.0
+    ]
+  ],
+  "fresh_seeds": 32,
+  "checkpoint": 16,
+  "method": "all-site",
+  "reset_rate": 0,
+  "input_sha256": {
+    "v70": {
+      "protocol.json": "8b4cdc482c2404261cff7f09497811ae1fdf285582d5b7601dda72ceed817ab6",
+      "checkpoints.jsonl": "d4ea7c2f9a427f084175ae8d7bfd7321ab78bb2a2c53748d58b59bd148d0a27b",
+      "prediction.json": "f80a7c6477cb0775d261df2ecaf312f10db46e5e316e0c28aac6b94025e19016",
+      "results.json": "3416697b2c27e2701a86e90a9a374bd7954b671b4cc73160fa440b573ddd6f3b"
+    },
+    "v71": {
+      "fraymus_v71_receipts.jsonl": "2a392df35a7f72e7224093f5411c5a8a53710132bb3dfd37a11f7b4aafc6024a",
+      "fraymus_v71_results.json": "7d2f0b951ccddb73a5c84cb91deb9d19b32b7d95e66a199349937c8faca4cd73"
+    },
+    "v72": {
+      "fraymus_v72_protocol.json": "fa1ae589dbb1797a2614de94132af02f700bd3ab136297f792d61f80bf9175aa",
+      "fraymus_v72_results.json": "80020c5b14c215e30e1fde5f4767e56d35b697e70e19398248952ffd020df420",
+      "fraymus_v72_receipts.jsonl": "f009ac0d920d13224d621b81309154e8add197d5030333f8b8e11aed8405a3e8",
+      "fraymus_v72_profiles_1.jsonl": "02d443da81a36e21f45751a2c14aefacb589d016246483e66b9a3e447111740d",
+      "fraymus_v72_profiles_2.jsonl": "bddf2e6012264b80a36cba213d5ece012c6663322f4cb38b76583876d4e51d0d",
+      "fraymus_v72_profiles_3.jsonl": "795ff19615149a7bdd75c744f41dc6a81a159b40346d80f498337bba3a17f404",
+      "fraymus_v72_profiles_4.jsonl": "d0eaf7ea4a65d9413d11d5d8a82669aab47159c7c7a676adb7577251644e0007",
+      "fraymus_v72_profiles_5.jsonl": "15c963c5d7ec3170583ae01cea073aac71e46bbe352a053fcd077de4b6c320ef"
+    },
+    "v73": {
+      "protocol": "0cbbab1c9ce7b9e98ca52abb21386db48054fa31f2705415d95004c95502b7a9",
+      "result": "ec46f598077b44b23cc05fcbf09c9b49436d5ea292ec2aedfd8fc16375bfa2f9",
+      "receipts": "b3a0784b55c64d9331e438b392284b3faaf2320c22db87d2469902e399363c7e"
+    }
+  },
+  "birth_width_grid": [
+    0.18,
+    0.21,
+    0.24,
+    0.27,
+    0.3,
+    0.33,
+    0.36
+  ],
+  "bootstrap_seed": 7401,
+  "bootstrap_draws": 6000,
+  "target_solver": "symmetric banded",
+  "forecasts": [
+    "slope",
+    "finite"
+  ],
+  "benchmarks": [
+    "exact_birth",
+    "exact_cost"
+  ],
+  "deletion": "both native v72 full-shift deletion vectors fixed across every grid width",
+  "primary": "insertion-gap correlation with the exact birth contribution, separately in each full-shift origin cohort",
+  "crossover": "single upward crossing between neighboring grid widths, with negative and positive 95% endpoint intervals",
+  "forecast_match": "supported exact and forecast crossings must share the same adjacent-width bracket"
+}

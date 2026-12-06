@@ -1,0 +1,62 @@
+{
+  "widths": [
+    0.18,
+    0.36
+  ],
+  "primary_width": 0.18,
+  "elastic_scales": [
+    0.0,
+    1.0
+  ],
+  "geometries": [
+    [
+      "Autonomous front",
+      0.0625
+    ],
+    [
+      "Uniform hopping",
+      0.0625
+    ],
+    [
+      "Golden deposition",
+      0.0625
+    ],
+    [
+      "Alternate rotation",
+      0.0625
+    ],
+    [
+      "Autonomous front",
+      1.0
+    ]
+  ],
+  "fresh_seeds": 32,
+  "checkpoint": 16,
+  "method": "all-site",
+  "reset_rate": 0,
+  "birth_width_grid": [
+    0.18,
+    0.21,
+    0.24,
+    0.27,
+    0.3,
+    0.33,
+    0.36
+  ],
+  "new_centers": [
+    221,
+    557
+  ],
+  "v74_protocol_sha256": "8e8a81ca654b87790a52445a2358b01dd76917cd00f8bd9f69f171b7583dfa25",
+  "radius": 16,
+  "start_offset": 8,
+  "safety_horizon": 160000,
+  "capture_seed": 7501,
+  "bootstrap_seed": 7502,
+  "bootstrap_draws": 6000,
+  "target_solver": "symmetric banded",
+  "eligibility": "interior above target and below upper rim after 16 accepted jumps",
+  "deletion": "both full-shift deletion vectors at the origin bath width fixed across all birth widths",
+  "primary": "classify supported or unresolved exact birth crossovers in all four autonomous full-shift cohorts; supported calls must predict the same adjacent-width bracket as the exact curve",
+  "crossover": "single upward crossing between neighboring grid widths, with negative and positive 95% endpoint intervals"
+}

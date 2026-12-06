@@ -1,0 +1,13 @@
+{
+  "protocol_sha256": "5d9c3b70f7c59cf7850203a4387cc3cbe28d96446a6fe7cc0b7395532336fcb5",
+  "checkpoints_sha256": "9f17b34996ac2375ddad1d2b804e0a2ef285d829f67a549a9138e002413ea9d0",
+  "loss_sha256": {
+    "fraymus_v75_loss_1.jsonl": "671b8e9ba5bd49b7967d12dcfac1906dc7dfa19dc3dadb447e28acdef4dded39",
+    "fraymus_v75_loss_2.jsonl": "8373973ca5bdb88513d3a9876ecc3d5aac20c114d9e69b5f6063585000563b06",
+    "fraymus_v75_loss_3.jsonl": "349b2855d9365a40818a2a3797f03786378b7db2d320af35ff451222a39fbce4",
+    "fraymus_v75_loss_4.jsonl": "0a03b8c4b552a6fbd87ea82eadf9280f5f2bb52675f94a115721f9808dafc7a1",
+    "fraymus_v75_loss_5.jsonl": "0ec920df3e733088070351d03b57569dfdf9787b74295a30c0bf520b6b2d8836"
+  },
+  "profile_count": 936,
+  "max_loss_rate_difference": 1.1275702593849246e-16
+}
